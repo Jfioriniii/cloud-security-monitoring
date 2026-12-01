@@ -4,4 +4,4 @@ Monitoring and optimization of AI models for performance, scalability and real-t
 ## Tech
 - Azure Monitor & Log Analytics
 - Terraform for Infrastructure as Code
-- High Availability & Disaster Recovery
+- High Availability & Disaster Recoverty
